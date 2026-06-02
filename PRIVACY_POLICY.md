@@ -1,4 +1,4 @@
-# Privacy Policy for LOS Mobile App
+# Privacy Policy for Fund Flick Mobile App
 
 **Effective Date:** June 2, 2026  
 **Last Updated:** June 2, 2026
@@ -7,7 +7,7 @@
 
 ## 1. Introduction
 
-LOS Mobile App ("App," "we," "us," "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and related services.
+Fund Flick ("App," "we," "us," "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and related services.
 
 **Organization:** Maitrii Infotech Solution Pvt Ltd  
 **Contact Email:** support@maitriiinfotech.com  
